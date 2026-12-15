@@ -1,8 +1,8 @@
 # 🌙 Pasar Malam Terakhir — 12 Stall, 96 Perbedaan, 8 Penjaga, 18 Alat Bantu
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-ffb84d)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
-[![repo](https://img.shields.io/badge/github-Herman--234%2Fpasar--malam--spot--the--difference-241447)](https://github.com/Herman-234/pasar-malam-spot-the-difference)
-[![license](https://img.shields.io/badge/license-MIT-7CFC9B)](LICENSE)
+[![make.fun · best-spot-the-difference-game-20261215-0400](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Herman-234/pasar-malam-spot-the-difference/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Herman-234/pasar-malam-spot-the-difference/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
 
 Entry for the make.fun bounty **“Make the best spot the difference game”**:
 https://make.fun/bounty/best-spot-the-difference-game-20261215-0400
